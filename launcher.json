@@ -5,7 +5,7 @@
       "access": "public", "default": true },
     { "id": "main-2", "name": "High State #2", "host": "104.234.180.158", "port": 7777, "password": "",
       "access": "whitelist" },
-    { "id": "main-3", "name": "High State #2", "host": "31.58.143.109:7777", "port": 7777, "password": "",
+    { "id": "main-3", "name": "High State #3", "host": "31.58.143.109", "port": 7777, "password": "",
       "access": "whitelist" }
   ],
   "maintenance": { "active": false, "message": "Server sedang diperbarui, kembali pukul 20.00 WIB." },
