@@ -16,7 +16,7 @@
     "url": "https://github.com/novusr/hsmp-content"
   },
   "links": [
-    { "id": "website", "label": "Website", "url": "https://github.com/novusr/hsmp-content" }
+    { "id": "website", "label": "Website", "url": "https://github.com/novusr/hsmp-content" },
     { "id": "discord", "label": "Discord", "url": "https://discord.gg/PVsjXFj9mc" }
   ]
 }
