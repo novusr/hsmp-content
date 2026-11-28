@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "version": "2026.11.29-dev1",
+  "files": [
+    {
+      "path": "hsmp-test.txt",
+      "size": 79,
+      "sha256": "841eabd7ec7b954169387a9d1c32c4c8f7740399374118173a66c7c0c39072fe"
+    }
+  ]
+}

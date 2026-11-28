@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "servers": [
+    { "id": "main-1", "name": "High State #1", "host": "play.example.org", "port": 7777, "password": "",
+      "access": "public", "default": true },
+    { "id": "main-2", "name": "High State #2", "host": "play.example.org", "port": 7778, "password": "",
+      "access": "whitelist" }
+  ],
+  "maintenance": { "active": false, "message": "Server sedang diperbarui, kembali pukul 20.00 WIB." },
+  "announcement": {
+    "id": "2026-11-29-dev",
+    "title": "Uji konten jarak jauh",
+    "body": "Pengumuman ini diambil dari repo hsmp-content.",
+    "url": "https://github.com/novusr/hsmp-content"
+  },
+  "links": [
+    { "id": "website", "label": "Website", "url": "https://github.com/novusr/hsmp-content" }
+  ]
+}

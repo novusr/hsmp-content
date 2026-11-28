@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "items": [
+    {
+      "id": "2026-12-06-car-meet",
+      "date": "2026-11-29",
+      "tag": "event",
+      "featured": true,
+      "title": "Sunrise Car Meet",
+      "summary": "Waktunya pamer kendaraan terbaikmu di Grove Street.",
+      "body": "Bawa build terbaikmu dan kumpul bareng komunitas.\n\n## Aturan\n- Datang tepat waktu\n- Tanpa kendaraan admin\n\nInfo lengkap di **Discord**.",
+      "url": "https://github.com/novusr/hsmp-content",
+      "event": { "start": "2026-12-06T19:00:00+07:00", "location": "Grove Street", "prize": "Rp 500.000" }
+    },
+    {
+      "id": "2026-11-29-launcher-030",
+      "date": "2026-11-29",
+      "tag": "update",
+      "title": "Launcher 0.3.0",
+      "summary": "Pembaruan otomatis, notifikasi event, dan bahasa English.",
+      "body": "Launcher versi baru sudah tersedia.\n\n- Pembaruan launcher dari dalam aplikasi\n- Pengingat event\n- Bahasa English",
+      "launcher_version": "0.3.0+3"
+    },
+    {
+      "id": "2026-11-28-welcome",
+      "date": "2026-11-28",
+      "tag": "announcement",
+      "title": "Selamat datang di High State",
+      "summary": "Server roleplay baru untuk Android dan PC.",
+      "body": "Terima kasih sudah mencoba launcher High State Multiplayer."
+    }
+  ]
+}
